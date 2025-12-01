@@ -1,0 +1,13 @@
+# MPLAB X / XC8 typical ignores
+dist/
+build/
+nbproject/private/
+*.hex
+*.cof
+*.map
+*.elf
+*.o
+*.as
+*.sym
+*.sdb
+*.d
